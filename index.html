@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Husnain Khattak — Premium luxury furniture for modern interiors and luxury living spaces.">
+    <title>Husnain Khattak — Luxury Furniture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@200;300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- 
+    HUSNAIN KHATTAK LUXURY FURNITURE
+    Designed for premium showroom experience with:
+    - Dynamic Category Tiles
+    - Interactive Product Detail Views
+    - WhatsApp Integration
+-->
+
+<body>
+
+    <!-- ═══ NAVBAR ═══ 
+         Glassmorphism effect with brand logo and functional collection links.
+    -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a class="nav-logo" href="#hero" style="text-decoration: none;">
+                <div class="brand-block">
+                    <span class="brand-name">HUSNAIN KHATTAK</span>
+                    <span class="brand-sub">Furniture</span>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a class="nav-link" href="#corner-sofa-sec">4-Seater</a>
+                <a class="nav-link" href="#plush-5-seater-sec">5-Seater</a>
+                <a class="nav-link" href="#jumbo-5-seater-sec">Jumbo 5-S</a>
+                <a class="nav-link" href="#dining-table-sec">Dining</a>
+                <a class="nav-link" href="#wardrobes-sec">Wardrobes</a>
+            </div>
+            <div class="nav-actions">
+                <div class="nav-search-bar" id="navbarSearchBar">
+                    <input type="text" id="navSearchInput" placeholder="Search collection..." autocomplete="off">
+                    <button id="btnNavSearchGo">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="11" cy="11" r="8" />
+                            <path d="m21 21-4.35-4.35" />
+                        </svg>
+                    </button>
+                    <button id="btnNavSearchExec">✕</button>
+                    <div class="nav-search-results" id="navSearchResults"></div>
+                    <div class="search-feedback" id="searchFeedback"></div>
+                </div>
+                <span class="nav-icon-ph" id="btnSearchTrigger" title="Search">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                </span>
+                <span class="nav-icon-ph" title="Wishlist">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path
+                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                    </svg>
+                </span>
+                <span class="nav-icon-ph" title="Cart">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 0 1-8 0" />
+                    </svg>
+                </span>
+            </div>
+            <div class="nav-hamburger" id="navHamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+
+
+
+
+    <!-- ═══ HERO ═══ 
+         The first impression: Cinematic background with central branding and key CTAs.
+    -->
+    <section class="hero" id="hero" style="height: 60vh; min-height: 400px;">
+        <div class="hero-bg"
+            style="background-image: url('for big background.jpeg'); background-size: cover; background-position: center; filter: blur(2px) brightness(0.6);">
+        </div>
+        <div class="hero-overlay"
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle at center, rgba(10,10,10,0.1) 0%, rgba(10,10,10,0.5) 100%);">
+        </div>
+        <div class="hero-content">
+            <div class="hero-eyebrow">
+                <span class="eyebrow-tag">New Collection — 2025</span>
+            </div>
+            <div class="hero-heading-block">
+                <h1 class="hero-title">Luxury Furniture<br><em>For Modern Living</em></h1>
+            </div>
+            <div class="hero-subtext">
+                <p class="hero-desc">Premium handcrafted furniture designed for modern interiors<br>and luxury living
+                    spaces.</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="hero-promo">
+            <span class="promo-main">DELIVERY ALL OVER UK</span>
+            <span class="promo-sub">FIRST CHECK ORDER ON YOUR DOOR THAN PAY</span>
+            <span class="promo-footer">ONLY FOR UK</span>
+        </div>
+
+        <div class="hero-scroll">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ═══ PAGE 1: CATEGORY SECTIONS ═══ 
+         Showroom style category tiles with titles and descriptions positioned below.
+    -->
+    <section class="category-view" id="categoryView">
+        <div class="category-grid">
+            <div class="category-item fade-target" id="corner-sofa-sec" data-category="corner_sofa">
+                <div class="category-card">
+                    <div class="category-card-bg"
+                        style="background-image: url('https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=1200&q=80');">
+                    </div>
+                </div>
+                <div class="category-info">
+                    <h2 class="category-title">Dylan 4 Seater Plush Velvet Corner Sofa</h2>
+                    <p class="category-desc">Elegance meets comfort. Premium velvet upholstery on a classic 4-seater
+                        frame.</p>
+                </div>
+            </div>
+
+            <div class="category-item fade-target" id="plush-5-seater-sec" data-category="plush_5_seater">
+                <div class="category-card">
+                    <div class="category-card-bg"
+                        style="background-image: url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80');">
+                    </div>
+                </div>
+                <div class="category-info">
+                    <h2 class="category-title">Dylan 5 Seater Plush Velvet Corner Sofa</h2>
+                    <p class="category-desc">Superior scale for grand living rooms. Our signature velvet finish in an
+                        expansive 5-seater layout.</p>
+                </div>
+            </div>
+
+            <div class="category-item fade-target" id="jumbo-sofa-sec" data-category="jumbo_sofa">
+                <div class="category-card">
+                    <div class="category-card-bg"
+                        style="background-image: url('4 Seater jumbo Cord Grey Corner Sofa .jpeg');">
+                    </div>
+                </div>
+                <div class="category-info">
+                    <h2 class="category-title">Dylan 4 Seater Jumbo Cord Sofa</h2>
+                    <p class="category-desc">Experience ultimate relaxation with our deep-seated jumbo cord fabric sofa,
+                        handcrafted for premium lounging.</p>
+                </div>
+            </div>
+
+            <div class="category-item fade-target" id="jumbo-5-seater-sec" data-category="jumbo_5_seater">
+                <div class="category-card">
+                    <div class="category-card-bg" style="background-image: url('for big background.jpeg');">
+                    </div>
+                </div>
+                <div class="category-info">
+                    <h2 class="category-title">Dylan 5 Seater Jumbo Cord Sofa</h2>
+                    <p class="category-desc">The ultimate family sanctuary. Extra-wide seating with plush cord fabric
+                        for maximum group comfort.</p>
+                </div>
+            </div>
+
+            <div class="category-item fade-target" id="sofa-beds-sec" data-category="sofa_beds">
+                <div class="category-card">
+                    <div class="category-card-bg"
+                        style="background-image: url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80');">
+                    </div>
+                </div>
+                <div class="category-info">
+                    <h2 class="category-title">Sofa Beds</h2>
+                    <p class="category-desc">Seamlessly transition from day to night with our luxury convertible
+                        designs, perfect for versatile modern spaces.</p>
+                </div>
+            </div>
+
+            <div class="category-item fade-target" id="wardrobes-sec" data-category="wardrobes">
+                <div class="category-card">
+                    <div class="category-card-bg"
+                        style="background-image: url('1 mirror door sliding door wardorbes.jpeg');">
+                    </div>
+                </div>
+                <div class="category-info">
+                    <h2 class="category-title">Sliding Mirror Door Wardrobes</h2>
+                    <p class="category-desc">Maximize your bedroom storage with our floor-to-ceiling mirror wardrobes,
+                        featuring a sleek, reflective finish.</p>
+                </div>
+            </div>
+
+            <div class="category-item fade-target" id="dining-table-sec" data-category="dining_tables">
+                <div class="category-card">
+                    <div class="category-card-bg" style="background-image: url('cream dining table.jpeg');">
+                    </div>
+                </div>
+                <div class="category-info">
+                    <h2 class="category-title">Luxury Dining Tables</h2>
+                    <p class="category-desc">Elegant dining solutions crafted from premium materials, designed to be the
+                        centerpiece of your home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PAGE 2: PRODUCT DETAIL VIEW ═══ 
+         Dynamic detail view that populates content based on the selected category.
+         Includes a hero image and a grid of color variations with WhatsApp integration.
+    -->
+    <section class="product-detail-view" id="productDetailView">
+        <div class="detail-header">
+            <div class="detail-title-block">
+                <button class="btn-back" id="btnBack">← Back to Collections</button>
+                <h2 class="sec-title" id="detailTitle">Product Name</h2>
+            </div>
+        </div>
+
+        <div class="detail-hero-box">
+            <button class="gallery-nav prev" id="galleryPrev">‹</button>
+            <img src="" alt="" class="detail-hero-img" id="detailHeroImg">
+            <button class="gallery-nav next" id="galleryNext">›</button>
+        </div>
+
+        <div class="variants-container">
+            <div id="sizeSelection" class="size-selection-row">
+                <!-- Size buttons injected by JS -->
+            </div>
+            <h3 class="variant-heading">Select Color Variation</h3>
+            <div class="variant-grid" id="variantGrid">
+                <!-- Variants injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ SECTION E — Trust Bar ═══ -->
+    <section class="content-section sec-e" id="secE">
+        <div class="sec-inner">
+            <div class="trust-bar">
+                <div class="trust-item">
+                    <span class="trust-title">10 Year Guarantee</span>
+                    <span class="trust-desc">On all solid wood frames</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-title">White Glove Delivery</span>
+                    <span class="trust-desc">Room of choice installation</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-title">Bespoke Orders</span>
+                    <span class="trust-desc">Custom sizing &amp; finishes</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-title">Design Consultation</span>
+                    <span class="trust-desc">Free in-home service</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer class="site-footer" id="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <span class="footer-brand">HUSNAIN KHATTAK</span>
+                    <span class="footer-brand-sub">Furniture</span>
+                    <p class="footer-tagline">Premium handcrafted furniture for modern living.</p>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-col-title">Collections</span>
+                    <a class="footer-link" href="#categoryView">Sofas</a>
+                    <a class="footer-link" href="#categoryView">Sofa Beds</a>
+                    <a class="footer-link" href="#categoryView">Wardrobes</a>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-col-title">Company</span>
+                    <a class="footer-link" href="#">About Us</a>
+                    <a class="footer-link" href="#">Showroom</a>
+                    <a class="footer-link" href="#">Sustainability</a>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-col-title">Contact</span>
+                    <a class="footer-link" href="#">Design Consultation</a>
+                    <a class="footer-link" href="#">Trade Enquiries</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="footer-copy">© 2025 Husnain Khattak Furniture. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
