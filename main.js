@@ -11,19 +11,21 @@ document.addEventListener('DOMContentLoaded', () => {
     */
     const productData = {
         'corner_sofa': {
-            title: 'Dylan 4 Seater Plush Velvet Corner Sofa',
-            heroImg: 'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=1400&q=80',
+            title: '4 Seater Dylan Plush Velvet Corner Sofa',
+            price: '300',
+            heroImg: 'black velet.jpeg',
             variants: [
-                { name: 'White', desc: 'Pure and minimal, perfect for bright modern spaces.', img: 'https://images.unsplash.com/photo-1550254478-ead40cc54513?auto=format&fit=crop&w=800&q=80' },
-                { name: 'Cream', desc: 'Warm and inviting, adds a touch of softness to any room.', img: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=800&q=80' },
-                { name: 'Grey', desc: 'Versatile and contemporary, a timeless choice for luxury interiors.', img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80' },
-                { name: 'Black', desc: 'Bold and dramatic, makes a strong statement in any setting.', img: 'https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=800&q=80' },
-                { name: 'Charcoal Grey', desc: 'Sophisticated and deep, ideal for a cinematic atmosphere.', img: 'https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=80' },
-                { name: 'Cammel', desc: 'Earthy and rich, brings warmth and organic texture to your home.', img: 'https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=800&q=80' }
+                { name: 'White', desc: 'Pure and minimal, perfect for bright modern spaces.', img: 'white dylan velvet.jpeg' },
+
+                { name: 'Grey', desc: 'Versatile and contemporary, a timeless choice for luxury interiors.', img: 'grey velvet.jpeg' },
+                { name: 'Black', desc: 'Bold and dramatic, makes a strong statement in any setting.', img: 'black velet.jpeg' },
+
+                { name: 'Cammel', desc: 'Earthy and rich, brings warmth and organic texture to your home.', img: 'camel velvet.jpeg' }
             ]
         },
         'plush_5_seater': {
-            title: 'Dylan 5 Seater Plush Velvet Corner Sofa',
+            title: '5 Seater Dylan Plush Velvet Corner Sofa',
+            price: '340',
             heroImg: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80',
             variants: [
                 { name: 'Silver Grey', desc: 'High-shine plush velvet in a sophisticated silver tone.', img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80' },
@@ -33,7 +35,8 @@ document.addEventListener('DOMContentLoaded', () => {
             ]
         },
         'jumbo_sofa': {
-            title: 'Dylan 4 Seater Jumbo Cord Sofa',
+            title: '4 Seater Jumbo Cord Sofa',
+            price: '300',
             heroImg: 'for big background.jpeg',
             variants: [
                 { name: 'White', desc: 'Pure and minimal, perfect for bright modern spaces.', img: 'white jumbo cord 4 seater.jpg' },
@@ -45,7 +48,8 @@ document.addEventListener('DOMContentLoaded', () => {
             ]
         },
         'jumbo_5_seater': {
-            title: 'Dylan 5 Seater Jumbo Cord Sofa',
+            title: '5 Seater Jumbo Cord Corner Sofa',
+            price: '340',
             heroImg: '5 seater cream jumbo cord sofa.jpg',
             variants: [
                 { name: 'Grey', desc: 'Spacious and plush grey jumbo cord, perfect for large families.', img: '5 seater jumbo cord grey sofa.jpg' },
@@ -54,45 +58,34 @@ document.addEventListener('DOMContentLoaded', () => {
                 { name: 'Cream', desc: 'Bright and inviting cream jumbo cord for a luxurious open feel.', img: '5 seater cream jumbo cord sofa.jpg' }
             ]
         },
-        'sofa_beds': {
-            title: 'Sofa Beds',
-            heroImg: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1400&q=80',
-            variants: [
-                { name: 'White', desc: 'Pure and minimal, perfect for bright modern spaces.', img: 'https://images.unsplash.com/photo-1512331283953-19967202267a?auto=format&fit=crop&w=800&q=80' },
-                { name: 'Cream', desc: 'Warm and inviting, adds a touch of softness to any room.', img: 'https://images.unsplash.com/photo-1507089947368-19c1da97753e?auto=format&fit=crop&w=800&q=80' },
-                { name: 'Grey', desc: 'Versatile and contemporary, a timeless choice for luxury interiors.', img: 'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=80' },
-                { name: 'Black', desc: 'Bold and dramatic, makes a strong statement in any setting.', img: 'https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=800&q=80' },
-                { name: 'Charcoal Grey', desc: 'Sophisticated and deep, ideal for a cinematic atmosphere.', img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80' },
-                { name: 'Cammel', desc: 'Earthy and rich, brings warmth and organic texture to your home.', img: 'https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=800&q=80' }
-            ]
-        },
         'wardrobes': {
             title: 'Sliding Mirror Wardrobes',
             heroImg: '1 mirror door sliding door wardorbes.jpeg',
             sizes: ['1 Mirrored', '2 Mirrored', '3 Mirrored'],
             variantsBySize: {
                 '1 Mirrored': [
-                    { name: '1 Mirrored', desc: 'Sleek single-door mirror wardrobe for compact spaces.', img: '1 mirror slidng door wardorebs.jpeg', interiorImg: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80' },
-                    { name: 'Modern Grey', desc: 'Minimalist 1-door design with full-length reflective mirror.', img: 'https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80' },
-                    { name: 'Gold Trim White', desc: 'Luxury 1-door wardrobe with elegant gold accents.', img: 'https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80' },
-                    { name: 'Oak Wood Finish', desc: 'Natural oak texture for a warm, organic bedroom feel.', img: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=800&q=80' }
+                    { name: '1 Mirrored', desc: 'Sleek single-door mirror wardrobe for compact spaces.', img: '1 mirror slidng door wardorebs.jpeg', interiorImg: '2 sliding mirror door wardorbes.jpeg' },
+                    { name: '2 Mirrored', desc: 'Minimalist 1-door design with full-length reflective mirror.', img: '1 mirror door sliding door wardorbes.jpeg', interiorImg: '1 mirrored interiois.jpg' },
+
+                    //images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=800&q=80' }
                 ],
                 '2 Mirrored': [
-                    { name: 'Midnight Black', desc: 'Premium 2-door sliding mirror wardrobe with deep charcoal finish.', img: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=800&q=80' },
-                    { name: 'Soft Cream', desc: 'Elegant 2-door mirrored storage for a warm bedroom feel.', img: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=800&q=80' },
-                    { name: 'Glossy White', desc: 'High-shine white finish for a clean, modern aesthetic.', img: 'https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80' },
-                    { name: 'Industrial Stone', desc: 'Bold stone-textured finish for contemporary interiors.', img: 'https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80' }
+                    { name: '1 Door', desc: 'Premium 2-door sliding mirror wardrobe with deep charcoal finish.', img: '2 door 1.jpg', interiorImg: '2 door interior' },
+                    { name: 'Soft Cream', desc: 'Elegant 2-door mirrored storage for a warm bedroom feel.', img: '2 door 2 .jpg', interiorImg: '2 door white interioir.jpg' },
+                    { name: 'Glossy White', desc: 'High-shine white finish for a clean, modern aesthetic.', img: '2 door 3.jpg', interiorImg: '2 door white interioir.jpg' },
+                    { name: 'Pure White', desc: 'Bold stone-textured finish for contemporary interiors.', img: '2 door white.jpg', interiorImg: '2 door white interioir.jpg' }
                 ],
                 '3 Mirrored': [
-                    { name: '3 Mirrored Door', desc: 'Expansive 3-door mirrored wardrobe for maximum storage.', img: 'https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80' },
-                    { name: 'Classic Silver', desc: 'Grand 3-door sliding system with architectural mirror panels.', img: 'https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80' },
-                    { name: 'Walnut Luxury', desc: 'Rich walnut wood finish with premium sliding mirrors.', img: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=800&q=80' },
-                    { name: 'Smoke Mirror', desc: 'Toned smoke mirror panels for a sophisticated dark luxury look.', img: 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80', interiorImg: 'https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=800&q=80' }
+                    { name: '3 Mirrored Light Cream', desc: 'Expansive 3-door mirrored wardrobe for maximum storage.', img: '3 sliding foor wardorbes.jpeg', interiorImg: 'cream 3 door interioir.jpg' },
+                    { name: '3 Mirrored Black', desc: 'Grand 3-door sliding system with architectural mirror panels.', img: '3 door blacked.jpg', interiorImg: '3 door blacked interior.jpg' },
+                    { name: '3 Mirrored Grey', desc: 'Rich walnut wood finish with premium sliding mirrors.', img: '3 mirror full.jpg', interiorImg: '3 mirror interior.jpg' },
+
                 ]
             }
         },
         'dining_tables': {
             title: 'Dining Table and 6 Chairs',
+            price: '270',
             heroImg: 'Black dining table.jpeg',
             variants: [
                 { name: 'Cream Marble & 6 Chairs', desc: 'Exquisite white marble with grey veining paired with plush grey velvet seating.', img: 'cream dining table.jpeg' },
@@ -112,6 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const btnBack = document.getElementById('btnBack');
 
     const detailTitle = document.getElementById('detailTitle');
+    const detailPrice = document.getElementById('detailPrice');
     const detailHeroImg = document.getElementById('detailHeroImg');
     const variantGrid = document.getElementById('variantGrid');
 
@@ -239,6 +233,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Populate Content
         detailTitle.textContent = data.title;
+        if (data.price) {
+            detailPrice.textContent = `£${data.price}`;
+        } else {
+            detailPrice.textContent = "";
+        }
         detailHeroImg.src = data.heroImg;
         currentGalleryImages = [data.heroImg];
         currentGalleryIndex = 0;
@@ -297,6 +296,9 @@ document.addEventListener('DOMContentLoaded', () => {
                         currentSelectedSize = size;
                         if (key === 'wardrobes') {
                             detailTitle.textContent = `${size} Sliding Door Wardrobe`;
+                            if (data.pricesBySize) {
+                                detailPrice.textContent = `£${data.pricesBySize[size]}`;
+                            }
                             if (data.variantsBySize) renderVariants(data.variantsBySize[size]);
                         }
                     }
@@ -308,6 +310,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
                         if (key === 'wardrobes') {
                             detailTitle.textContent = `${size} Sliding Door Wardrobe`;
+                            if (data.pricesBySize) {
+                                detailPrice.textContent = `£${data.pricesBySize[size]}`;
+                            }
                             if (data.variantsBySize) renderVariants(data.variantsBySize[size]);
                         }
                     };

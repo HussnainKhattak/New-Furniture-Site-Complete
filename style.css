@@ -622,6 +622,15 @@ body {
     font-size: clamp(18px, 2.2vw, 28px);
     font-weight: 400;
     color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.detail-price {
+    font-family: var(--font-sans);
+    font-size: clamp(20px, 2.5vw, 32px);
+    font-weight: 700;
+    color: var(--accent-gold);
+    letter-spacing: 1px;
 }
 
 .detail-hero-box {
